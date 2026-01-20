@@ -1,0 +1,21 @@
+{
+  "name": "mcp-notion",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "MCP server to read/write Notion and expose resources/tools to LLM agents.",
+  "main": "notion-mcp-server.js",
+  "scripts": {
+    "start:http": "node notion-mcp-server.js http",
+    "start:stdio": "node notion-mcp-server.js stdio",
+    "lint": "node --check notion-mcp-server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.25.2",
+    "@notionhq/client": "^5.7.0",
+    "dotenv": "^17.2.3",
+    "zod": "^4.3.5"
+  }
+}
